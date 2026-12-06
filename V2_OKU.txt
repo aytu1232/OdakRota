@@ -1,0 +1,12 @@
+ODAKROTA V2 — GÜNCELLEME
+1. Mevcut OdakRota klasörünü yedekle. ZIP içindeki 6 dosyayı otomasyon.py ile aynı klasöre kopyala; otomasyon.py ve onay.py değiştirilsin. marka.json, takvim.json ve eski çıktılar korunur.
+2. VS Code terminalinde: py -3 -m pip install -r requirements_v2.txt
+3. py -3 otomasyon.py --mode ollama --model qwen2.5:7b --open
+   6/6 beklenir. 3 denemeden sonra başarısız kontrol kalırsa insan onayı verme; uretim_raporu.json dosyasını incele. Benzerlik testi sadece eski demo ile karşılaştırmadır, telif kontrolü değildir.
+4. py -3 medya_v2.py --tts edge --open
+   Edge TTS internet bağlantısı gerektirir ve ses metnini çevrimiçi servise gönderir; yalnızca kurgusal, kişisel olmayan içerik kullan. Servis erişimi veya kullanım koşulları değişebilir. Eğitim amaçlı kullan; yayın hakkını ayrıca doğrula. Alternatif: --tts dosya --ses-dosyasi "C:\...\ses.mp3". Yerel espeak kuruluysa --tts espeak.
+   Bu komut son üretim klasörünü kullanır. Belirli klasör için --run "ciktilar\KLASOR" eklenebilir.
+5. Görseller ilk aşamada Python şablonu + LLM başlıklarıdır; gerçek üretken görsel modeline prompt gönderilmez. Üç AI arka planını G1.png, G2.png, G3.png olarak bir klasöre kaydedip aynı komuta --gorsel-klasoru "KLASOR" ekleyerek gerçek AI görsellerini tipografi ve videoya bağlayabilirsin. Kullanılan görsel aracını ve prompt kanıtlarını ayrıca kaydet.
+6. Tüm içerikleri görüp dinledikten sonra py -3 onay.py. Dışarıya yayın yok.
+7. TAM_URETIM.bat 3 ve 4'ü sırayla çalıştırır. Önce ayrı ayrı dene.
+Test: Kullanıcının yüklediği JSON ile Linux üzerinde Pillow + yerel espeak + FFmpeg ile üç PNG, MP3 ve 18 saniyelik MP4 üretildi. Windows, gerçek Ollama V2 isteği ve çevrimiçi Edge TTS bu ortamda denenmedi.

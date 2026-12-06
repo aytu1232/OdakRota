@@ -1,0 +1,9 @@
+OdakRota V5 — editoryal onarım (ChatGPT)
+Bu paket yerel modelin hatalı içeriğini ChatGPT ile yeniden yazılmış içeriklerle düzeltir. Yeni Ollama çağrısı yapmaz. V4 dosyaları ve sonuçları değişmeden kalır. Yeni klasörde kaynak_ollama ve editor_notu.txt ile üretim kanıtı korunur.
+1. ZIP içeriğini OdakRota ana klasörüne çıkart.
+2. VS Code terminalinde:
+   py -3 editor_onar.py --run ".\ciktilar\20261204_223323_820782" --open
+3. 10/10 olursa yeni klasör için medya üret:
+   py -3 medya_v2.py --tts edge --open
+   Komut en son üretim klasörünü seçer; başka üretim çalıştırıldıysa --run ile doğru klasörü belirt.
+4. Medya üretimi henüz insan onayı değildir. Edge TTS internet gerektirir. Görseller varsayılan olarak Python şablonlarıdır; üretken görsel arka planları sonraki adımda eklenebilir.

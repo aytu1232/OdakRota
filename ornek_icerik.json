@@ -1,0 +1,55 @@
+{
+  "blog": {
+    "baslik": "Günlük plan nasıl yapılır? 5 sade adım",
+    "anahtar_kelime": "günlük plan nasıl yapılır",
+    "meta": "Günlük planını beş sade adımla oluştur: görevlerini yaz, öncelik seç, zaman ayır, mola ver ve gününü değerlendir.",
+    "metin": "Günün başında ne yapacağını bilmek, karar vermeyi kolaylaştırabilir. İyi bir günlük plan, her dakikayı doldurmak değil, önemli işlere gerçekçi bir yer açmaktır. OdakRota, bu yaklaşım üzerine tasarlanan kurgusal bir dijital planlama markasıdır. Aşağıdaki adımları herhangi bir defter veya görev listesiyle deneyebilirsin.\n\n## 1. Görevlerini yaz\nAklındaki işleri tek bir listeye topla. Ders, iş, kişisel işler ve dinlenme için ayrı notlar kullanabilirsin. Henüz sıraya koymak zorunda değilsin. Örneğin bir öğrenci, ödev taslağı hazırlamayı, ders notlarını gözden geçirmeyi ve alışverişi aynı listede görebilir.\n\n## 2. Bir ana öncelik belirle\nBugün tamamlandığında en çok işine yarayacak görevi seç. Ardından uygun görürsen iki küçük görev ekle. Her işin aynı anda acil olduğunu varsayma. Büyük bir görevi küçük adımlara böl: sunum hazırlamak yerine önce sunumun ana başlıklarını yaz.\n\n## 3. Zaman ayır, boşluk bırak\nGörevler için yaklaşık zaman aralıkları belirle. Bir işi bitirmen beklediğinden uzun sürebilir; bu nedenle geçişlere ve beklenmedik işlere boşluk bırak. Örneğin 10.00–10.30 arasında taslak oluşturmayı, ardından kısa bir arayı planlayabilirsin. Bu süreler bir örnektir, zorunlu bir kural değildir.\n\n## 4. Bir işe odaklan\nSeçtiğin zaman aralığında tek görevi öne al. Dikkatini dağıtan bildirimleri mümkünse sessize al. Yorulduğunda ara ver; planın sana yardımcı olması için esnek kalması gerekir. İşin yarım kalırsa bir sonraki küçük adımı not et.\n\n## 5. Gününü değerlendir\nAkşam birkaç dakika ayır: Neyi tamamladın? Neyi yarına bırakmak daha mantıklı? Yarın için bir öncelik belirle. Her görevi bitirememek planın başarısız olduğu anlamına gelmez. Planını koşullarına göre güncelle.\n\n## Sonuç\nGünlük plan nasıl yapılır sorusuna tek bir doğru cevap yok. Başlangıç için küçük, anlaşılır ve uygulanabilir bir liste yeterli olabilir. Bugün bir öncelik seç ve planlamayı kendi ritminde dene."
+  },
+  "sosyal": [
+    {
+      "id": "S1",
+      "kanal": "Instagram",
+      "metin": "Gününü doldurmak yerine önemli olana yer aç. OdakRota, sade planlama fikriyle tasarlanan kurgusal bir marka. Bugün görevlerini yaz, bir öncelik seç ve küçük bir adımla başla. Senin ilk adımın ne? #OdakRota #GünlükPlan #KüçükAdımlar"
+    },
+    {
+      "id": "S2",
+      "kanal": "X",
+      "metin": "Bugün yalnızca bir görevi öne alabilseydin hangisini seçerdin? Bir öncelik belirle, ona yer aç. Yanıtlarda paylaş. #OdakRota #Odaklanma"
+    },
+    {
+      "id": "S3",
+      "kanal": "X",
+      "metin": "Yeni haftaya uzun bir listeyle başlamak zorunda değilsin. Bir hedef seç, ilk küçük adımını yaz. Bu hafta neye odaklanacaksın? #OdakRota #HaftalıkPlan"
+    }
+  ],
+  "gorsel": [
+    {
+      "id": "G1",
+      "baslik": "Gününü sadeleştir.",
+      "alt": "Bir öncelik. Küçük bir adım.",
+      "prompt": "OdakRota için özgün 4:5 minimalist poster. Koyu yeşil zemin, mint renkli üç görev kartı ve tek işaretli kutu. Krem alanlar, geniş boşluk, sade geometrik şekiller. Logo taklidi ve insan yüzü yok. Metinsiz üret; başlığı sonradan ekle."
+    },
+    {
+      "id": "G2",
+      "baslik": "Tek göreve yer aç.",
+      "alt": "Bugünün önceliğini seç.",
+      "prompt": "OdakRota için özgün 4:5 minimalist görsel. Krem arka plan, koyu yeşil dairesel odak halkası, merkezde mint işaretli tek görev. Dengeli kompozisyon, gölge az, metinsiz; rakip markalar yok."
+    },
+    {
+      "id": "G3",
+      "baslik": "Haftanı gözden geçir.",
+      "alt": "Neler tamamlandı? Sırada ne var?",
+      "prompt": "OdakRota için 9:16 özgün haftalık değerlendirme posteri. Koyu yeşil arka plan, yedi geometrik gün kutusu, mint vurgu, açık krem tipografi alanı. Metinsiz üret; gerçek uygulama ekranı veya logo taklidi yok."
+    }
+  ],
+  "video": {
+    "sure": 18,
+    "sahneler": [
+      "0–4 sn: Gününü doldurmak zorunda değilsin.",
+      "4–9 sn: Bir öncelik seç.",
+      "9–14 sn: Küçük bir adımla başla.",
+      "14–18 sn: OdakRota — Gününü planla, hedefine odaklan."
+    ],
+    "ses": "Gününü doldurmak zorunda değilsin. Önemli olana yer aç. Bugün bir öncelik seç, işini küçük parçalara ayır ve ilk adımla başla. OdakRota. Gününü planla, hedefine odaklan."
+  }
+}

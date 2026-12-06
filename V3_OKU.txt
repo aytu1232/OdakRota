@@ -1,0 +1,10 @@
+OdakRota V3 – hedefli onarım
+Bu üç dosyayı mevcut OdakRota klasörüne çıkar, otomasyon.py üzerine yaz.
+Mevcut başarısız üretimi koruyarak onarmak:
+py -3 onar.py --run ".\ciktilar\20261204_221646_615056" --model qwen2.5:7b --open
+Yeni üretimlerde otomasyon.py blog ve ses için hedefli onarım kullanır.
+Onarım yeni çıktı klasörü oluşturur. Sosyal, görsel ve video sahneleri değişmez.
+Otomatik kontrollerden biri başarısızsa çıkış kodu 2 olur; içerikler yine kaydedilir.
+Sadece blog ve ses alanları otomatik onarılır; diğer kontroller başarısız kalırsa manuel inceleme gerekir.
+6/6 olmadan medya üretimine geçme. 6/6 içerik kalitesi/telif garantisi değildir.
+Gerçek Ollama yanıtları Windows üzerinde henüz test edilmedi; sentetik test ile onarım mantığı doğrulandı.

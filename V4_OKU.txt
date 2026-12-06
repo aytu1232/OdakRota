@@ -1,0 +1,6 @@
+OdakRota V4 — V3 üzerine hedefli yama
+onar.py dosyasını mevcut OdakRota ana klasörüne çıkar, eski onar.py dosyasını değiştir. Yeni kütüphane gerekmez.
+VS Code terminalinde:
+py -3 onar.py --run ".\ciktilar\20261204_222350_281458" --model qwen2.5:7b --open
+Blog düz metin parçalarından birleştirilir; SEO başlığı ve meta editoryal şablondur. Ses metni ayrı cümlelerden oluşturulur. Başarısız kontroller geçilmiş sayılmaz. HTTP hata gövdesi üretim raporuna yazılır. Eski klasör korunur; yeni klasör oluşturulur.
+Test: örnek model yanıtları ile kontrol edildi; gerçek Ollama/Windows çalıştırması henüz yapılmadı. 6/6 içerik kalitesi veya telif onayı değildir. Medya senaryosu ve görsel briefleri değişmez, ayrıca incelenmelidir.
